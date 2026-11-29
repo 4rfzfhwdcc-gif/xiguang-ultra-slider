@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Xiguang Ultra Reasoning Slider",
+    "description": "Adds four Ultra effort levels and a slider to native DeepSeek Flash and Pro models."
+  },
+  "label": "Reasoning effort",
+  "hint": "Drag to set reasoning effort (further right costs more tokens)",
+  "error.prefix": "Switch failed: "
+}

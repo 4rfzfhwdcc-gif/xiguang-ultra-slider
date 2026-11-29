@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "汐光 Ultra 推理滑条",
+    "description": "在原生 DeepSeek Flash 与 Pro 模型的推理等级中加入四个 Ultra 档位，并提供滑条。"
+  },
+  "label": "推理强度",
+  "hint": "拖动调整推理强度（越往右越费 token）",
+  "error.prefix": "切换失败："
+}

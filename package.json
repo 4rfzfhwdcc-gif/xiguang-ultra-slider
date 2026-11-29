@@ -1,0 +1,48 @@
+{
+  "name": "xiguang-ultra-slider",
+  "version": "1.0.0",
+  "description": "Integrates Xiguang Ultra effort levels into the native DeepSeek model menu and adds a reasoning slider.",
+  "engines": {
+    "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "meta": {
+    "title": "Xiguang Ultra Reasoning Slider",
+    "description": "Native DeepSeek Flash and Pro model selection with four Ultra effort levels and a snap-to-level slider."
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "url": "git+https://github.com/4rfzfhwdcc-gif/xiguang-ultra-slider.git",
+    "type": "git"
+  }
+}
